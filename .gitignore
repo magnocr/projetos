@@ -1,0 +1,38 @@
+
+
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Segurança e credenciais
+*.key
+.env
+
+# Logs de execução
+*.log
+log.txt
+
+# Backups gerados
+*.zip
+
+# Diretórios de execução
+Arquivos_execucao/
+destino/
+restaurado/
+
+# Bancos de dados gerados
+*.db
+
+# Arquivos temporários do Windows
+Thumbs.db
+desktop.ini
+
+# Configurações locais do VS Code
+.vscode/
